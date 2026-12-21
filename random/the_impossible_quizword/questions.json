@@ -76,7 +76,7 @@
     "a3": "Type 'ablock'",
     "a4": "Get Crosserville to make it",
     "c": [], "w": [1,2,3,4], "n": true, 
-		"custom": [{"x":50, "y":55, "dx":34, "dy":30,"use":"correct"}]
+		"custom": [{"x":46, "y":50, "dx":40, "dy":40,"use":"correct"}]
   },
 	"9": {
     "q": "Which is a crossword?",
