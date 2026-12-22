@@ -76,7 +76,7 @@
     "a3": "Type 'ablock'",
     "a4": "Get Crosserville to make it",
     "c": [], "w": [1,2,3,4], "n": true, 
-		"custom": [{"x":46, "y":50, "dx":40, "dy":40,"use":"correct"}]
+		"custom": [{"x":46, "y":46, "dx":40, "dy":44,"use":"correct"}]
   },
 	"9": {
     "q": "Which is a crossword?",
@@ -158,11 +158,11 @@
   },
   "18": {
     "q": "You're halfway there! Which reward would you like?",
-    "a1": "The Answer",
-		"a2": "The Question",
+    "a1": "The Question",
+		"a2": "The Answer",
     "a3": "The Crossword",
     "a4": "This isn't halfway: half of 35 is 17.5",
-    "c": [1], "w": [2,3,4], "n": true
+    "c": [2], "w": [1,3,4], "n": true
   },
 	"19": {
     "q": "What do you call more than one rebus?",
@@ -208,18 +208,18 @@
     "c": [2], "w": [1,3,4], "n": true
   },
   "24": {
-		"q": "17A?",
-    "a1": "3",
-		"a2": "4",
-    "a3": "5",
-    "a4": "6",
-    "c": [1], "w": [2,3,4], "n": true
+		"q": "19A?",
+    "a1": "Johnsonofdonut",
+		"a2": "Lux",
+    "a3": "Van Gogh Moth",
+    "a4": "TechTc",
+    "c": [3], "w": [2,3,4], "n": true
   },
 	"25": {
-		"q": "17D?",
+		"q": "19D?",
     "a1": "Meta?",
 		"a2": "There is no such word",
-    "a3": "Better than 17A",
+    "a3": "Better than 19A",
     "a4": "Well then cheer it up!",
     "c": [4], "w": [1,2,3], "n": true
   },
@@ -294,20 +294,21 @@
     "c": [1], "w": [2,3,4], "n": true, "bomb":10
   },
 	"34": {
-		"q": "Penultimate Question: Has this quiz made sense?",
-    "a1": "yay almost there!",
-		"a2": "lend me an ear as I say this: what on earth was that",
-    "a3": "nope, made me go gaga",
-    "a4": "certain words in this question seem a little sus",
-    "c": [4], "w": [1,2,3], "n": true
+		"q": "None of these answers made sense. What am I missing",
+    "a1": "yay",
+		"a2": "ear",
+    "a3": "gaga",
+    "a4": "this is pointless",
+    "c": [], "w": [1,2,3,4], "n": true,
+		"custom":[{"x":836, "y":165, "dx":45, "dy":75, "use":"correct"}]
   },
   "35": {
 		"q": "Why Would You Clue It Like That?",
     "a1": "loaf told me to",
 		"a2": "it's funny",
-    "a3": "so NorthenLion plays it",
-    "a4": "I'm the solver, actually",
-    "c": [2], "w": [1,3,4], "n": true, "bomb":10
+    "a3": "so NorthenLion will play it",
+    "a4": "I'm the solver, actually, I didn't clue it",
+    "c": [2], "w": [1,3,4], "n": true, "bomb":12
   },
   "36": {
     "q": "//end screen",
