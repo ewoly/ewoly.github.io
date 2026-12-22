@@ -209,11 +209,11 @@
   },
   "24": {
 		"q": "19A?",
-    "a1": "Johnsonofdonut",
-		"a2": "Lux",
+    "a1": "Lux",
+		"a2": "Rhenium",
     "a3": "Van Gogh Moth",
     "a4": "TechTc",
-    "c": [3], "w": [2,3,4], "n": true
+    "c": [3], "w": [1,2,4], "n": true
   },
 	"25": {
 		"q": "19D?",
@@ -305,7 +305,7 @@
   "35": {
 		"q": "Why Would You Clue It Like That?",
     "a1": "loaf told me to",
-		"a2": "it's funny",
+		"a2": "it's funny lol",
     "a3": "so NorthenLion will play it",
     "a4": "I'm the solver, actually, I didn't clue it",
     "c": [2], "w": [1,3,4], "n": true, "bomb":12
